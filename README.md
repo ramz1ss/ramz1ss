@@ -6,13 +6,13 @@
 
 [Explore my repositories](https://github.com/ramz1ss?tab=repositories) · [Open-source ecosystem](#the-ecosystem) · [Additional projects](#additional-projects) · [Follow on GitHub](https://github.com/ramz1ss)
 
-<img src="assets/stats.svg" width="100%" alt="10 public projects, 7 flagship tools, 7 flagship tools CI verified at launch, 3 additional projects">
+<img src="assets/stats.svg" width="100%" alt="11 public projects, 8 flagship tools, 7 tools CI verified at launch, 3 additional projects">
 
 </div>
 
 ## The ecosystem
 
-Seven tools. One philosophy: make complex developer workflows more transparent, useful and accessible.
+Eight open-source tools for developers and creators.
 
 <table>
 <tr>
@@ -29,9 +29,11 @@ Seven tools. One philosophy: make complex developer workflows more transparent, 
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/ramz1ss/PrivacyMirror"><img src="assets/privacymirror.svg" width="100%" alt="PrivacyMirror: Inspect browser signals and local HAR archives."></a><br><a href="https://github.com/ramz1ss/PrivacyMirror/actions">Build checks</a> · <a href="https://github.com/ramz1ss/PrivacyMirror/issues">Issues</a></td>
-<td width="50%"><b>Open collaboration.</b><br>Have an idea, found a bug, or want to contribute? Explore the repositories and join the discussion.</td>
+<td width="50%"><a href="https://github.com/ramz1ss/SilentSense"><img src="assets/silentsense.svg" width="100%" alt="SilentSense — Estimate English speech from silent video with local AI and explore motion without AI."></a><br><a href="https://github.com/ramz1ss/SilentSense#windows-quick-start">AI setup</a> · <a href="https://github.com/ramz1ss/SilentSense/blob/main/docs/studio.jpg">Preview</a> · <a href="https://github.com/ramz1ss/SilentSense/issues">Issues</a></td>
 </tr>
 </table>
+
+**Open collaboration.** Have an idea, found a bug, or want to contribute? Explore the repositories and join the discussion.
 
 ## Additional projects
 
@@ -60,7 +62,7 @@ Experiments and reusable tools for web motion, interaction design and trading au
 
 ## Build status
 
-All seven tools passed their defined CI checks at their initial publication milestone (December 2026). These are early public versions; see each repository for current status and limitations.
+The original seven tools passed their CI checks at launch in December 2026. SilentSense passed [five local unit tests](https://github.com/ramz1ss/SilentSense/blob/main/test_lipread.py). See its [speech recognition results and limitations](https://github.com/ramz1ss/SilentSense#what-we-tested).
 
 <div align="center">
 
