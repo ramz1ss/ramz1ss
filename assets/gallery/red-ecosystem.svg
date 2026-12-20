@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 204" width="1080" height="204" role="img" aria-label="Red Builder, Red Insights and Red Replies">
+<rect width="1080" height="204" rx="24" fill="#101014"/>
+<path d="M180 79H900" stroke="#ab1833" stroke-width="3"/>
+<g transform="translate(180 79)">
+<circle r="56" fill="#101014" stroke="#671628" stroke-width="2"/>
+<circle r="46" fill="#a20e29"/>
+<g fill="none" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-14 -13l-14 13 14 13M14 -13l14 13 -14 13M6 -23L-6 23"/>
+</g>
+<text y="99" fill="#fff" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="36">Red Builder</text></g>
+<g transform="translate(540 79)">
+<circle r="56" fill="#101014" stroke="#671628" stroke-width="2"/>
+<circle r="46" fill="#a20e29"/>
+<g fill="none" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-24 20V6M-8 20V-5M8 20V1M24 20V-15M-25 -8L-9 -20 6 -14 23 -26"/>
+</g>
+<text y="99" fill="#fff" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="36">Red Insights</text></g>
+<g transform="translate(900 79)">
+<circle r="56" fill="#101014" stroke="#671628" stroke-width="2"/>
+<circle r="46" fill="#a20e29"/>
+<g fill="none" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-18 -20H18Q27 -20 27 -11V8Q27 17 18 17H-5L-20 27V17Q-27 16 -27 8V-11Q-27 -20 -18 -20ZM-13 -6H13M-13 4H4"/>
+</g>
+<text y="99" fill="#fff" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="36">Red Replies</text></g>
+</svg>
