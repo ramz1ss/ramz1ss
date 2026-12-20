@@ -2,11 +2,25 @@
 
 <a href="https://github.com/ramz1ss/ramz1ss"><img src="assets/gallery/ramziss.webp" width="100%" alt="RAMZISS — Independent software developer"></a>
 
-**12 public projects** &nbsp; · &nbsp; [Agents and testing](#agents-and-testing) &nbsp; · &nbsp; [Code and operations](#code-and-operations) &nbsp; · &nbsp; [Video and motion](#video-and-motion)
+**15 public projects** &nbsp; · &nbsp; [Red Ecosystem](#red-ecosystem) &nbsp; · &nbsp; [Agents and testing](#agents-and-testing) &nbsp; · &nbsp; [Code and operations](#code-and-operations) &nbsp; · &nbsp; [Video and motion](#video-and-motion)
 
 </div>
 
-I build tools that help developers check an agent’s work, understand unfamiliar code and show people how a product works. Most run locally, so you can try them on your own machine.
+I build tools for developers and small businesses, from testing software to understanding what customers need.
+
+## Red Ecosystem
+
+<img src="assets/gallery/red-ecosystem.svg" width="100%" alt="Red Builder, Red Insights and Red Replies">
+
+Three independent plugins for running a business online. Here’s how a shop could use all three to improve its delivery page.
+
+| Plugin | What it does |
+| --- | --- |
+| [**Red Builder**](https://github.com/ramz1ss/red-builder) | Guide a coding agent through building the page and testing it on mobile. |
+| [**Red Insights**](https://github.com/ramz1ss/red-insights) | Compare Google Search Console queries with Google Analytics data to see how shoppers find and use the page. |
+| [**Red Replies**](https://github.com/ramz1ss/red-replies) | Draft WhatsApp Business replies in English or Arabic for your approval and turn recurring delivery questions into an FAQ. |
+
+Take the questions shoppers keep asking back to Red Builder to improve the page.
 
 ## Agents and testing
 
