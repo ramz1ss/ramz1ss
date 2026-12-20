@@ -1,83 +1,125 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="RAMZISS — Independent innovation. Open-source freedom.">
+<a href="https://github.com/ramz1ss/ramz1ss"><img src="assets/gallery/ramziss.webp" width="100%" alt="RAMZISS — Independent software developer"></a>
 
-**Independent developer · Open-source builder · Product creator**
-
-[Explore my repositories](https://github.com/ramz1ss?tab=repositories) · [Open-source ecosystem](#the-ecosystem) · [Additional projects](#additional-projects) · [Follow on GitHub](https://github.com/ramz1ss)
-
-<img src="assets/stats.svg" width="100%" alt="12 public projects, 9 flagship tools, 8 tools CI verified at launch, 3 additional projects">
+**12 public projects** &nbsp; · &nbsp; [Agents and testing](#agents-and-testing) &nbsp; · &nbsp; [Code and operations](#code-and-operations) &nbsp; · &nbsp; [Video and motion](#video-and-motion)
 
 </div>
 
-## The ecosystem
+I build tools that help developers check an agent’s work, understand unfamiliar code and show people how a product works. Most run locally, so you can try them on your own machine.
 
-Nine open-source tools for developers and creators.
-
-<a href="https://github.com/ramz1ss/AgentProof"><img src="https://raw.githubusercontent.com/ramz1ss/AgentProof/main/docs/banner.webp" width="100%" alt="AgentProof — Verify what AI agents actually did."></a>
-
-**[AgentProof](https://github.com/ramz1ss/AgentProof)** checks an AI agent’s work against the files it produced. Try the missing-invoice demo or connect it to NVIDIA NOCA.
-
-[Quick start](https://github.com/ramz1ss/AgentProof#quick-start) · [Example report](https://github.com/ramz1ss/AgentProof#example-report) · [NOCA setup](https://github.com/ramz1ss/AgentProof/blob/main/docs/noca.md) · [Build checks](https://github.com/ramz1ss/AgentProof/actions) · [Issues](https://github.com/ramz1ss/AgentProof/issues)
+## Agents and testing
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/ramz1ss/GhostButton"><img src="assets/ghostbutton.svg" width="100%" alt="GhostButton: Find broken buttons and unfinished functionality."></a><br><a href="https://github.com/ramz1ss/GhostButton/actions">Build checks</a> · <a href="https://github.com/ramz1ss/GhostButton/issues">Issues</a></td>
-<td width="50%"><a href="https://github.com/ramz1ss/StackBill"><img src="assets/stackbill.svg" width="100%" alt="StackBill: Estimate SaaS infrastructure costs and margins."></a><br><a href="https://github.com/ramz1ss/StackBill/actions">Build checks</a> · <a href="https://github.com/ramz1ss/StackBill/issues">Issues</a></td>
+<td width="50%" valign="top">
+<a href="https://github.com/ramz1ss/AgentProof"><img src="assets/gallery/agentproof.webp" width="100%" alt="AgentProof"></a>
+<h3><a href="https://github.com/ramz1ss/AgentProof">AgentProof</a></h3>
+<p>Check an AI agent’s completion claim against the files it actually produced.</p>
+<a href="https://github.com/ramz1ss/AgentProof#example-report">Example report</a> &nbsp;·&nbsp; <a href="https://github.com/ramz1ss/AgentProof/issues">Issues</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ramz1ss/AgentPassport"><img src="assets/gallery/agentpassport.webp" width="100%" alt="AgentPassport"></a>
+<h3><a href="https://github.com/ramz1ss/AgentPassport">AgentPassport</a></h3>
+<p>Carry decisions, constraints and next steps between AI coding assistants.</p>
+<a href="https://github.com/ramz1ss/AgentPassport#how-it-works">How it works</a> &nbsp;·&nbsp; <a href="https://github.com/ramz1ss/AgentPassport/issues">Issues</a>
+</td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/ramz1ss/AgentPassport"><img src="assets/agentpassport.svg" width="100%" alt="AgentPassport: Portable project memory for AI coding assistants."></a><br><a href="https://github.com/ramz1ss/AgentPassport/actions">Build checks</a> · <a href="https://github.com/ramz1ss/AgentPassport/issues">Issues</a></td>
-<td width="50%"><a href="https://github.com/ramz1ss/DevTimeMachine"><img src="assets/devtimemachine.svg" width="100%" alt="DevTimeMachine: Replay commits and compare historical changes."></a><br><a href="https://github.com/ramz1ss/DevTimeMachine/actions">Build checks</a> · <a href="https://github.com/ramz1ss/DevTimeMachine/issues">Issues</a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/ramz1ss/DemoPilot"><img src="assets/demopilot.svg" width="100%" alt="DemoPilot: Script browser scenes and render cinematic MP4s."></a><br><a href="https://github.com/ramz1ss/DemoPilot/actions">Build checks</a> · <a href="https://github.com/ramz1ss/DemoPilot/issues">Issues</a></td>
-<td width="50%"><a href="https://github.com/ramz1ss/CodeCity"><img src="assets/codecity.svg" width="100%" alt="CodeCity: Explore files, districts and local dependencies."></a><br><a href="https://github.com/ramz1ss/CodeCity/actions">Build checks</a> · <a href="https://github.com/ramz1ss/CodeCity/issues">Issues</a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/ramz1ss/PrivacyMirror"><img src="assets/privacymirror.svg" width="100%" alt="PrivacyMirror: Inspect browser signals and local HAR archives."></a><br><a href="https://github.com/ramz1ss/PrivacyMirror/actions">Build checks</a> · <a href="https://github.com/ramz1ss/PrivacyMirror/issues">Issues</a></td>
-<td width="50%"><a href="https://github.com/ramz1ss/SilentSense"><img src="assets/silentsense.svg" width="100%" alt="SilentSense — Estimate English speech from silent video with local AI and explore motion without AI."></a><br><a href="https://github.com/ramz1ss/SilentSense#windows-quick-start">AI setup</a> · <a href="https://github.com/ramz1ss/SilentSense/blob/main/docs/studio.jpg">Preview</a> · <a href="https://github.com/ramz1ss/SilentSense/issues">Issues</a></td>
+<td width="50%" valign="top">
+<a href="https://github.com/ramz1ss/GhostButton"><img src="assets/gallery/ghostbutton.webp" width="100%" alt="GhostButton"></a>
+<h3><a href="https://github.com/ramz1ss/GhostButton">GhostButton</a></h3>
+<p>Test website interactions in Chromium and spot controls that do nothing.</p>
+<a href="https://github.com/ramz1ss/GhostButton#ghostbutton-playground">Playground</a> &nbsp;·&nbsp; <a href="https://github.com/ramz1ss/GhostButton/issues">Issues</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ramz1ss/PrivacyMirror"><img src="assets/gallery/privacymirror.webp" width="100%" alt="PrivacyMirror"></a>
+<h3><a href="https://github.com/ramz1ss/PrivacyMirror">PrivacyMirror</a></h3>
+<p>Inspect browser signals and saved network traffic locally.</p>
+<a href="https://github.com/ramz1ss/PrivacyMirror#features">Features</a> &nbsp;·&nbsp; <a href="https://github.com/ramz1ss/PrivacyMirror/issues">Issues</a>
+</td>
 </tr>
 </table>
 
-**Open collaboration.** Have an idea, found a bug, or want to contribute? Explore the repositories and join the discussion.
-
-## Additional projects
-
-Experiments and reusable tools for web motion, interaction design and trading automation.
+## Code and operations
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/ramz1ss/standout-hero-motion"><img src="assets/standout-hero-motion.svg" width="100%" alt="Standout Hero Motion: Accessible animated hero sections and starters."></a><br><a href="https://github.com/ramz1ss/standout-hero-motion">Repository</a> · <a href="https://github.com/ramz1ss/standout-hero-motion/issues">Issues</a></td>
-<td width="50%"><a href="https://github.com/ramz1ss/grok-motion-kit"><img src="assets/grok-motion-kit.svg" width="100%" alt="Grok Motion Kit: Scroll-animation skill and demo for Grok users."></a><br><a href="https://github.com/ramz1ss/grok-motion-kit">Repository</a> · <a href="https://github.com/ramz1ss/grok-motion-kit/issues">Issues</a></td>
+<td width="50%" valign="top">
+<a href="https://github.com/ramz1ss/CodeCity"><img src="assets/gallery/codecity.webp" width="100%" alt="CodeCity"></a>
+<h3><a href="https://github.com/ramz1ss/CodeCity">CodeCity</a></h3>
+<p>Explore a codebase in 3D, with folders as districts and files as buildings.</p>
+<a href="https://github.com/ramz1ss/CodeCity#what-the-metrics-mean">Explore metrics</a> &nbsp;·&nbsp; <a href="https://github.com/ramz1ss/CodeCity/issues">Issues</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ramz1ss/DevTimeMachine"><img src="assets/gallery/devtimemachine.webp" width="100%" alt="DevTimeMachine"></a>
+<h3><a href="https://github.com/ramz1ss/DevTimeMachine">DevTimeMachine</a></h3>
+<p>Replay Git history and compare your project at two points in time.</p>
+<a href="https://github.com/ramz1ss/DevTimeMachine#what-you-can-do">Compare revisions</a> &nbsp;·&nbsp; <a href="https://github.com/ramz1ss/DevTimeMachine/issues">Issues</a>
+</td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/ramz1ss/binance-auto-trading-bot"><img src="assets/binance-auto-trading-bot.svg" width="100%" alt="Crypto Desk: Binance bot with paper trading and risk controls."></a><br><a href="https://github.com/ramz1ss/binance-auto-trading-bot">Repository</a> · <a href="https://github.com/ramz1ss/binance-auto-trading-bot/issues">Issues</a></td>
-<td width="50%"><b>More to explore.</b><br>Explore the complete <a href="https://github.com/ramz1ss?tab=repositories">public repository collection</a>. Trading automation is experimental software, not financial advice.</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ramz1ss/StackBill"><img src="assets/gallery/stackbill.webp" width="100%" alt="StackBill"></a>
+<h3><a href="https://github.com/ramz1ss/StackBill">StackBill</a></h3>
+<p>Model how infrastructure costs change your SaaS margins.</p>
+<a href="https://github.com/ramz1ss/StackBill#cost-model">Cost model</a> &nbsp;·&nbsp; <a href="https://github.com/ramz1ss/StackBill/issues">Issues</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ramz1ss/binance-auto-trading-bot"><img src="assets/gallery/binance-auto-trading-bot.webp" width="100%" alt="Crypto Desk"></a>
+<h3><a href="https://github.com/ramz1ss/binance-auto-trading-bot">Crypto Desk</a></h3>
+<p>Explore a Binance Spot trading dashboard. Paper trading is the default.</p>
+<a href="https://github.com/ramz1ss/binance-auto-trading-bot#how-it-works">How it works</a> &nbsp;·&nbsp; <a href="https://github.com/ramz1ss/binance-auto-trading-bot/issues">Issues</a>
+</td>
 </tr>
 </table>
 
-## What I build with
+## Video and motion
 
-`Python` · `JavaScript` · `Node.js` · `HTML/CSS` · `GSAP` · `Playwright` · `FFmpeg` · `Git` · `GitHub Actions`
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ramz1ss/DemoPilot"><img src="assets/gallery/demopilot.webp" width="100%" alt="DemoPilot"></a>
+<h3><a href="https://github.com/ramz1ss/DemoPilot">DemoPilot</a></h3>
+<p>Storyboard a browser walkthrough and render it as an MP4 product demo.</p>
+<a href="https://github.com/ramz1ss/DemoPilot#quick-start">Quick start</a> &nbsp;·&nbsp; <a href="https://github.com/ramz1ss/DemoPilot/issues">Issues</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ramz1ss/SilentSense"><img src="assets/gallery/silentsense.webp" width="100%" alt="SilentSense"></a>
+<h3><a href="https://github.com/ramz1ss/SilentSense">SilentSense</a></h3>
+<p>Analyze movement in silent video or estimate English speech with local AI.</p>
+<a href="https://github.com/ramz1ss/SilentSense#what-we-tested">Test results</a> &nbsp;·&nbsp; <a href="https://github.com/ramz1ss/SilentSense/issues">Issues</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ramz1ss/grok-motion-kit"><img src="assets/gallery/grok-motion-kit.webp" width="100%" alt="Grok Motion Kit"></a>
+<h3><a href="https://github.com/ramz1ss/grok-motion-kit">Grok Motion Kit</a></h3>
+<p>Build scrolling stories with pinned scenes, parallax and animated counters.</p>
+<a href="https://github.com/ramz1ss/grok-motion-kit#demo">View demo</a> &nbsp;·&nbsp; <a href="https://github.com/ramz1ss/grok-motion-kit/issues">Issues</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ramz1ss/standout-hero-motion"><img src="assets/gallery/standout-hero-motion.webp" width="100%" alt="Standout Hero Motion"></a>
+<h3><a href="https://github.com/ramz1ss/standout-hero-motion">Standout Hero Motion</a></h3>
+<p>Create responsive website hero sections with CSS and GSAP.</p>
+<a href="https://github.com/ramz1ss/standout-hero-motion#hero-motion-lab-demo">Motion lab</a> &nbsp;·&nbsp; <a href="https://github.com/ramz1ss/standout-hero-motion/issues">Issues</a>
+</td>
+</tr>
+</table>
 
-## The principles
-
-- **Local-first where possible.** Keep control close to the user.
-- **Working software over empty promises.** Test the workflows that matter.
-- **Open by design.** Publish source, document limitations, welcome contributions.
-
-## Build status
+<details>
+<summary><b>Test results and limitations</b></summary>
 
 AgentProof passed [18 automated tests and browser layout checks](https://github.com/ramz1ss/AgentProof/actions/runs/50603182284) using simulated NOCA responses. Live NOCA validation is pending.
 
 The original seven tools passed their CI checks at launch in December 2026. SilentSense passed [five local unit tests](https://github.com/ramz1ss/SilentSense/blob/main/test_lipread.py). See its [speech recognition results and limitations](https://github.com/ramz1ss/SilentSense#what-we-tested).
 
-<div align="center">
+</details>
 
 ---
 
-**RAMZISS** · Build with purpose. Ship with proof.
+<div align="center">
 
-[View all projects](https://github.com/ramz1ss?tab=repositories)
+**RAMZISS** &nbsp; · &nbsp; [All repositories](https://github.com/ramz1ss?tab=repositories) &nbsp; · &nbsp; [Website](https://ramziss.com) &nbsp; · &nbsp; [X](https://x.com/ramziss_)
 
 </div>
