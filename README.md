@@ -12,7 +12,9 @@ I build tools for developers and small businesses, from testing software to unde
 
 <img src="assets/gallery/red-ecosystem.svg" width="100%" alt="Red Builder, Red Insights and Red Replies">
 
-Three independent plugins for running a business online. Here’s how a shop could use all three to improve its delivery page.
+**The Red Ecosystem brings together three plugins designed for Grok workflows.** They use the Cursor plugin format.
+
+Here’s how a shop could use all three to improve its delivery page.
 
 | Plugin | What it does |
 | --- | --- |
