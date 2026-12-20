@@ -6,13 +6,19 @@
 
 [Explore my repositories](https://github.com/ramz1ss?tab=repositories) · [Open-source ecosystem](#the-ecosystem) · [Additional projects](#additional-projects) · [Follow on GitHub](https://github.com/ramz1ss)
 
-<img src="assets/stats.svg" width="100%" alt="11 public projects, 8 flagship tools, 7 tools CI verified at launch, 3 additional projects">
+<img src="assets/stats.svg" width="100%" alt="12 public projects, 9 flagship tools, 8 tools CI verified at launch, 3 additional projects">
 
 </div>
 
 ## The ecosystem
 
-Eight open-source tools for developers and creators.
+Nine open-source tools for developers and creators.
+
+<a href="https://github.com/ramz1ss/AgentProof"><img src="https://raw.githubusercontent.com/ramz1ss/AgentProof/main/docs/banner.webp" width="100%" alt="AgentProof — Verify what AI agents actually did."></a>
+
+**[AgentProof](https://github.com/ramz1ss/AgentProof)** checks an AI agent’s work against the files it produced. Try the missing-invoice demo or connect it to NVIDIA NOCA.
+
+[Quick start](https://github.com/ramz1ss/AgentProof#quick-start) · [Example report](https://github.com/ramz1ss/AgentProof#example-report) · [NOCA setup](https://github.com/ramz1ss/AgentProof/blob/main/docs/noca.md) · [Build checks](https://github.com/ramz1ss/AgentProof/actions) · [Issues](https://github.com/ramz1ss/AgentProof/issues)
 
 <table>
 <tr>
@@ -61,6 +67,8 @@ Experiments and reusable tools for web motion, interaction design and trading au
 - **Open by design.** Publish source, document limitations, welcome contributions.
 
 ## Build status
+
+AgentProof passed [18 automated tests and browser layout checks](https://github.com/ramz1ss/AgentProof/actions/runs/50603182284) using simulated NOCA responses. Live NOCA validation is pending.
 
 The original seven tools passed their CI checks at launch in December 2026. SilentSense passed [five local unit tests](https://github.com/ramz1ss/SilentSense/blob/main/test_lipread.py). See its [speech recognition results and limitations](https://github.com/ramz1ss/SilentSense#what-we-tested).
 
